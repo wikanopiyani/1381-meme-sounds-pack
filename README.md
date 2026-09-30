@@ -13,6 +13,7 @@ Stop wasting time searching for low-quality MP3s one by one. This pack is the mo
 *   TikTok / Reels / Shorts
 *   Twitch / YouTube Live Streaming
 *   Podcasts
+*   Facebook Post
 ## 🛠️ Usage
 Simply drag and drop the files into your timeline or soundboard application.
 ---
